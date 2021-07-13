@@ -1,1 +1,3 @@
 Welcome to the study wiki!
+
+All links are on the right side...
